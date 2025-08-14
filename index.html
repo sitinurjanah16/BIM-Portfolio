@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio BIM Modeler - Nama Anda</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header & Navigasi -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#hero" class="text-2xl font-extrabold text-[#2E3192]">BIMModeller</a>
+            <div class="space-x-4 hidden md:flex">
+                <a href="#about" class="text-gray-600 hover:text-[#00A6ED] transition">Tentang</a>
+                <a href="#portfolio" class="text-gray-600 hover:text-[#00A6ED] transition">Portofolio</a>
+                <a href="#skills" class="text-gray-600 hover:text-[#00A6ED] transition">Keahlian</a>
+                <a href="#contact" class="text-gray-600 hover:text-[#00A6ED] transition">Kontak</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-[#00A6ED]">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <a href="#about" class="block px-4 py-2 text-gray-600 hover:bg-gray-100 transition">Tentang</a>
+            <a href="#portfolio" class="block px-4 py-2 text-gray-600 hover:bg-gray-100 transition">Portofolio</a>
+            <a href="#skills" class="block px-4 py-2 text-gray-600 hover:bg-gray-100 transition">Keahlian</a>
+            <a href="#contact" class="block px-4 py-2 text-gray-600 hover:bg-gray-100 transition">Kontak</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Bagian Hero -->
+        <section id="hero" class="bg-gradient-to-r from-[#2E3192] to-[#00A6ED] text-white py-20 px-4 text-center">
+            <div class="container mx-auto">
+                <div class="h-32 w-32 mx-auto mb-4 bg-gray-300 rounded-full flex items-center justify-center text-4xl text-gray-600 font-bold">
+                    [Foto]
+                </div>
+                <h1 class="text-4xl md:text-6xl font-black mb-2">Nama Anda</h1>
+                <p class="text-lg md:text-2xl font-light mb-8">BIM Modeler & Konsultan Solusi Digital Konstruksi</p>
+                <div class="space-x-4">
+                    <a href="#portfolio" class="bg-white text-[#2E3192] font-bold py-3 px-6 rounded-full shadow-lg hover:bg-gray-200 transition">Lihat Portofolio</a>
+                    <a href="#contact" class="bg-transparent border-2 border-white text-white font-bold py-3 px-6 rounded-full hover:bg-white hover:text-[#2E3192] transition">Hubungi Saya</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Tentang Saya -->
+        <section id="about" class="py-16 px-4 bg-white">
+            <div class="container mx-auto max-w-4xl">
+                <h2 class="text-3xl font-bold text-[#2E3192] mb-6 text-center">Tentang Saya</h2>
+                <p class="text-gray-700 text-lg leading-relaxed">
+                    Saya adalah seorang profesional BIM Modeler yang berfokus pada efisiensi, akurasi, dan inovasi dalam industri AEC. Dengan pengalaman bertahun-tahun, saya tidak hanya membangun model 3D, tetapi juga menciptakan solusi digital yang komprehensif untuk mengoptimalkan alur kerja, mengurangi biaya, dan meningkatkan kolaborasi tim. Saya memiliki keahlian khusus di bidang manajemen fasilitas dan analisis keberlanjutan.
+                </p>
+                <p class="text-gray-700 text-lg leading-relaxed mt-4">
+                    Misi saya adalah membantu klien mengubah tantangan proyek menjadi peluang melalui penerapan BIM yang cerdas. Saya berkomitmen untuk memberikan hasil yang tidak hanya memenuhi, tetapi melampaui harapan, menjadikan setiap proyek sukses yang bisa dibanggakan.
+                </p>
+            </div>
+        </section>
+
+        <!-- Bagian Portofolio -->
+        <section id="portfolio" class="py-16 px-4 bg-gray-200">
+            <div class="container mx-auto">
+                <h2 class="text-3xl font-bold text-[#2E3192] mb-12 text-center">Proyek Terbaru Saya</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Proyek 1 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transition-transform hover:scale-105">
+                        <img src="https://placehold.co/600x400/7542a8/ffffff?text=Proyek+1" alt="Project 1" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-[#2E3192]">Nama Proyek 1</h3>
+                            <p class="text-gray-600 mt-2">Deskripsi singkat proyek. Fokus pada solusi yang diberikan, misalnya: "Pengembangan model BIM untuk manajemen fasilitas sebuah bangunan komersial."</p>
+                            <a href="#" class="inline-block mt-4 text-[#00A6ED] font-semibold hover:underline">Lihat Detail &rarr;</a>
+                        </div>
+                    </div>
+                    <!-- Proyek 2 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transition-transform hover:scale-105">
+                        <img src="https://placehold.co/600x400/f58220/ffffff?text=Proyek+2" alt="Project 2" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-[#2E3192]">Nama Proyek 2</h3>
+                            <p class="text-gray-600 mt-2">Deskripsi singkat proyek. Fokus pada solusi yang diberikan, misalnya: "Analisis keberlanjutan dan energi pada proyek perumahan."</p>
+                            <a href="#" class="inline-block mt-4 text-[#00A6ED] font-semibold hover:underline">Lihat Detail &rarr;</a>
+                        </div>
+                    </div>
+                    <!-- Proyek 3 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transition-transform hover:scale-105">
+                        <img src="https://placehold.co/600x400/ffd100/ffffff?text=Proyek+3" alt="Project 3" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-[#2E3192]">Nama Proyek 3</h3>
+                            <p class="text-gray-600 mt-2">Deskripsi singkat proyek. Fokus pada solusi yang diberikan, misalnya: "Model BIM untuk simulasi deteksi tabrakan."</p>
+                            <a href="#" class="inline-block mt-4 text-[#00A6ED] font-semibold hover:underline">Lihat Detail &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Keahlian -->
+        <section id="skills" class="py-16 px-4 bg-white">
+            <div class="container mx-auto">
+                <h2 class="text-3xl font-bold text-[#2E3192] mb-12 text-center">Keahlian & Kompetensi Utama</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                    <div class="p-6 bg-gray-100 rounded-lg shadow-md transition hover:bg-[#2E3192] hover:text-white">
+                        <p class="text-5xl mb-4">🧩</p>
+                        <h3 class="text-xl font-bold mb-2">Pemodelan BIM</h3>
+                        <p class="text-gray-600 group-hover:text-gray-200">Revit, ArchiCAD, Navisworks</p>
+                    </div>
+                    <div class="p-6 bg-gray-100 rounded-lg shadow-md transition hover:bg-[#00A6ED] hover:text-white">
+                        <p class="text-5xl mb-4">🏢</p>
+                        <h3 class="text-xl font-bold mb-2">Manajemen Fasilitas</h3>
+                        <p class="text-gray-600 group-hover:text-gray-200">Model As-Built, Digital Twin, COBie</p>
+                    </div>
+                    <div class="p-6 bg-gray-100 rounded-lg shadow-md transition hover:bg-[#7542A8] hover:text-white">
+                        <p class="text-5xl mb-4">🌿</p>
+                        <h3 class="text-xl font-bold mb-2">Keberlanjutan</h3>
+                        <p class="text-gray-600 group-hover:text-gray-200">Analisis Energi, Pelaporan ESG</p>
+                    </div>
+                    <div class="p-6 bg-gray-100 rounded-lg shadow-md transition hover:bg-[#F58220] hover:text-white">
+                        <p class="text-5xl mb-4">🤝</p>
+                        <h3 class="text-xl font-bold mb-2">Kolaborasi Proyek</h3>
+                        <p class="text-gray-600 group-hover:text-gray-200">Clash Detection, BIM 360, ISO 19650</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Kontak -->
+        <section id="contact" class="py-16 px-4 bg-gray-200">
+            <div class="container mx-auto max-w-2xl">
+                <h2 class="text-3xl font-bold text-[#2E3192] mb-6 text-center">Hubungi Saya</h2>
+                <p class="text-gray-600 text-center mb-8">
+                    Tertarik untuk berkolaborasi atau membutuhkan konsultasi? Silakan isi formulir di bawah ini, atau hubungi saya melalui media sosial.
+                </p>
+                <form class="bg-white p-8 rounded-lg shadow-md space-y-6">
+                    <div>
+                        <label for="name" class="block text-gray-700 font-bold mb-2">Nama Lengkap</label>
+                        <input type="text" id="name" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#00A6ED]">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-gray-700 font-bold mb-2">Email</label>
+                        <input type="email" id="email" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#00A6ED]">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-gray-700 font-bold mb-2">Pesan Anda</label>
+                        <textarea id="message" rows="5" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#00A6ED]"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-[#2E3192] text-white font-bold py-3 rounded-lg shadow-md hover:bg-[#00A6ED] transition duration-300">
+                        Kirim Pesan
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#2E3192] text-white py-8 px-4 text-center">
+        <div class="container mx-auto">
+            <p>&copy; 2024 Portofolio BIM Modeler. Semua hak cipta dilindungi.</p>
+            <div class="mt-4 space-x-4">
+                <!-- Tambahkan link media sosial Anda di sini -->
+                <a href="#" class="text-gray-300 hover:text-white transition">LinkedIn</a>
+                <a href="#" class="text-gray-300 hover:text-white transition">Instagram</a>
+                <a href="#" class="text-gray-300 hover:text-white transition">Behance</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Contoh sederhana untuk mengontrol scroll navigasi
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
